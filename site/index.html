@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Артур — сайт-портфолио студента-разработчика</title>
+  <meta name="description" content="Сайт-портфолио Артура: студент ГУАП, frontend-разработчик. Обо мне, учебные проекты и галерея работ, контакты и форма обратной связи.">
+  <meta name="author" content="Артур">
+  <meta name="theme-color" content="#0d1326">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Артур — сайт-портфолио студента-разработчика">
+  <meta property="og:description" content="Ручная вёрстка, адаптивные интерфейсы и учебные проекты: HTML, CSS, JavaScript.">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- SVG-спрайт: иконки интерфейса (масштабируемая векторная графика) -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-github" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.73.81 1.18 1.84 1.18 3.1 0 4.42-2.7 5.4-5.27 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+    </symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M21.9 4.3 19 19.2c-.2 1-.8 1.2-1.6.8l-4.4-3.3-2.1 2c-.2.2-.4.4-.9.4l.3-4.5 8.2-7.4c.4-.3-.1-.5-.6-.2L7.7 13.2l-4.4-1.4c-1-.3-1-1 .2-1.4l17.2-6.6c.8-.3 1.5.2 1.2 1.5Z"/>
+    </symbol>
+    <symbol id="i-vk" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12.785 16.241s.288-.032.436-.191c.136-.147.132-.423.132-.423s-.019-1.292.58-1.483c.59-.188 1.348 1.248 2.151 1.802.607.419 1.068.327 1.068.327l2.146-.03s1.122-.07.59-.954c-.043-.072-.31-.654-1.598-1.851-1.348-1.253-1.168-1.086.456-3.328.99-1.363 1.386-2.196 1.263-2.552-.118-.34-.845-.25-.845-.25l-2.42.015s-.18-.025-.313.055c-.13.079-.213.26-.213.26s-.383 1.02-.893 1.888c-1.077 1.83-1.508 1.927-1.684 1.813-.41-.266-.308-1.07-.308-1.64 0-1.79.27-2.537-.523-2.73-.26-.063-.453-.105-1.123-.113-.86-.01-1.585.003-1.998.206-.274.135-.485.435-.356.452.159.02.52.097.712.36.247.337.238 1.094.238 1.094s.142 2.114-.332 2.377c-.325.18-.774-.188-1.732-1.876-.49-.85-.86-1.79-.86-1.79s-.072-.176-.2-.27c-.155-.115-.372-.15-.372-.15l-2.3.015s-.346.01-.472.16c-.113.133-.009.41-.009.41s1.8 4.214 3.84 6.337c1.87 1.943 3.99 1.816 3.99 1.816h.96z"/>
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <rect x="2" y="4" width="20" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="m3 7 9 6.2L21 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+    <symbol id="i-code" viewBox="0 0 24 24">
+      <path d="m16 18 6-6-6-6M8 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24">
+      <path d="M12 2 2 7l10 5 10-5-10-5zM2 12l10 5 10-5M2 17l10 5 10-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-braces" viewBox="0 0 24 24">
+      <path d="M8 3H7a2 2 0 0 0-2 2v4.5A2.5 2.5 0 0 1 2.5 12 2.5 2.5 0 0 1 5 14.5V19a2 2 0 0 0 2 2h1M16 3h1a2 2 0 0 1 2 2v4.5A2.5 2.5 0 0 0 21.5 12 2.5 2.5 0 0 0 19 14.5V19a2 2 0 0 1-2 2h-1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24">
+      <rect x="2.5" y="4" width="19" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="m7 9 3 3-3 3M12.5 15H17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-branch" viewBox="0 0 24 24">
+      <circle cx="6" cy="5" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <circle cx="6" cy="19" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <circle cx="18" cy="7" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M6 7.2v9.6M18 9.2a7 7 0 0 1-7 7H8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24">
+      <path d="M12 19l7-7 3 3-7 7-3-3zM18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="11" cy="11" r="1.8" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24">
+      <path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m4 12.5 5.2 5.2L20 6.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 7.5v5.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="12" cy="16.2" r="1.1" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24">
+      <path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M14 14h2.5v2.5H14zM17.5 14H20v2.5h-2.5zM14 17.5h2.5V20H14zM17.5 17.5H20V20h-2.5z" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <!-- ===================== ШАПКА И НАВИГАЦИЯ ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home" aria-label="Артур — на главную">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="40" height="40">
+            <defs>
+              <linearGradient id="logo-grad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#6366f1"/>
+                <stop offset="1" stop-color="#06b6d4"/>
+              </linearGradient>
+            </defs>
+            <rect width="40" height="40" rx="12" fill="url(#logo-grad)"/>
+            <path d="M15.5 13.5 9.5 20l6 6.5M24.5 13.5 30.5 20l-6 6.5M21.8 11.5l-3.6 17" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">Артур<span class="logo-dot">.dev</span></span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home">Главная</a></li>
+          <li><a class="nav-link" href="#about">Обо мне</a></li>
+          <li><a class="nav-link" href="#portfolio">Портфолио</a></li>
+          <li><a class="nav-link" href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-small header-cta" href="#contacts">Написать мне</a>
+
+      <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Открыть меню">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== ГЛАВНАЯ ===================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-decor hero-decor-1" aria-hidden="true"></div>
+      <div class="hero-decor hero-decor-2" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>Студент ГУАП · frontend-разработчик</p>
+          <h1 id="hero-title">Делаю сайты, которыми приятно пользоваться <span class="text-gradient">с любого устройства</span></h1>
+          <p class="hero-lead">Меня зовут Артур. Я изучаю веб-разработку и собираю интерфейсы вручную: от семантической разметки и адаптивных сеток до интерактивных форм. Внимательно отношусь к деталям, скорости загрузки и удобству на смартфоне.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#portfolio">
+              Смотреть работы
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#contacts">Связаться со мной</a>
+          </div>
+
+          <ul class="hero-facts" aria-label="Кратко обо мне">
+            <li><span class="fact-strong">HTML · CSS · JS</span><span>основной стек</span></li>
+            <li><span class="fact-strong">Санкт-Петербург</span><span>учусь и работаю над проектами</span></li>
+            <li><span class="fact-strong">Открыт к стажировке</span><span>учебные и некоммерческие задачи</span></li>
+          </ul>
+        </div>
+
+        <figure class="hero-photo">
+          <div class="hero-photo-blob" aria-hidden="true"></div>
+          <div class="hero-photo-frame">
+            <!-- Личное фото автора (кадр 4:5, файл img/photo.jpg).
+                 Если файла нет, onerror покажет авторскую иллюстрацию photo-placeholder.svg -->
+            <img src="img/photo.jpg" alt="Артур — автор сайта-портфолио" width="800" height="1000"
+                 onerror="this.onerror=null;this.src='img/photo-placeholder.svg';">
+          </div>
+          <figcaption class="hero-photo-badge">
+            <span class="badge-pulse" aria-hidden="true"></span>
+            Открыт к предложениям
+          </figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="Перейти к разделу «Обо мне»">
+        <span>Листайте дальше</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+      </a>
+    </section>
+
+    <!-- ===================== ОБО МНЕ ===================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-tag">01 · Обо мне</p>
+          <h2 class="section-title" id="about-title">Учусь превращать идеи в аккуратные веб-страницы</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>Я студент Санкт-Петербургского государственного университета аэрокосмического приборостроения (ГУАП) и учусь превращать идеи в аккуратные веб-страницы. Начал с вёрстки учебных макетов, затем перешёл к интерактиву: пишу скрипты на JavaScript, собираю формы с проверкой ввода и подключаю небольшие проекты на Python для автоматизации рутинных задач.</p>
+            <p>В работе придерживаюсь простого правила: сайт должен быть понятным без инструкции. Поэтому сначала продумываю структуру и навигацию, затем — визуальный ритм, а после проверяю каждый раздел на узком экране смартфона. Мне нравится, когда код остаётся читаемым: осмысленные имена классов, семантические теги, CSS-переменные и минимум лишних зависимостей.</p>
+            <p>Сейчас углубляюсь в адаптивную вёрстку, доступность интерфейсов и Git. Готов брать учебные и некоммерческие проекты, чтобы расти в командной разработке.</p>
+
+            <ul class="principles" aria-label="Принципы в работе">
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+                <span><strong>Семантика.</strong> Понятная структура страницы и корректные теги.</span>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+                <span><strong>Доступность.</strong> Контраст, фокус с клавиатуры, подписи к полям.</span>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+                <span><strong>Скорость.</strong> Лёгкая векторная графика и никаких тяжёлых библиотек.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skills reveal">
+            <h3 class="skills-title">Навыки и инструменты</h3>
+            <ul class="skills-list">
+              <li class="skill-card">
+                <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></span>
+                <span class="skill-name">HTML5</span>
+                <span class="skill-desc">Семантическая разметка, доступность, формы</span>
+              </li>
+              <li class="skill-card">
+                <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
+                <span class="skill-name">CSS3</span>
+                <span class="skill-desc">Grid, Flexbox, переменные, адаптивность</span>
+              </li>
+              <li class="skill-card">
+                <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-braces"/></svg></span>
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-desc">DOM, события, валидация форм, localStorage</span>
+              </li>
+              <li class="skill-card">
+                <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-terminal"/></svg></span>
+                <span class="skill-name">Python</span>
+                <span class="skill-desc">Автоматизация, скрипты, библиотека Pillow</span>
+              </li>
+              <li class="skill-card">
+                <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-branch"/></svg></span>
+                <span class="skill-name">Git и GitHub</span>
+                <span class="skill-desc">Коммиты, ветки, публикация на GitHub Pages</span>
+              </li>
+              <li class="skill-card">
+                <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg></span>
+                <span class="skill-name">Figma</span>
+                <span class="skill-desc">Чтение макетов, сетки, отступы, типографика</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ПОРТФОЛИО / ГАЛЕРЕЯ ===================== -->
+    <section class="section section-alt" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-tag">02 · Портфолио</p>
+          <h2 class="section-title" id="portfolio-title">Работы, которые я сделал во время учёбы</h2>
+          <p class="section-lead">Четыре учебных проекта: от этого сайта-визитки до моделирования бизнес-процессов и автоматизации документов. Наведите курсор на карточку, чтобы рассмотреть детали.</p>
+        </div>
+
+        <div class="gallery" role="list">
+          <article class="work-card reveal" role="listitem">
+            <figure class="work-thumb">
+              <img src="img/work-1.svg" alt="Макет страницы сайта-портфолио в окне браузера" width="800" height="520" loading="lazy">
+            </figure>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-num">01</span>
+                <ul class="tags" aria-label="Технологии">
+                  <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+                </ul>
+              </div>
+              <h3 class="work-title">Сайт-портфолио</h3>
+              <p class="work-desc">Одностраничный сайт-визитка, который вы сейчас видите: ручная вёрстка, адаптивные сетки CSS Grid и Flexbox, плавная навигация и проверка формы на JavaScript.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" role="listitem">
+            <figure class="work-thumb">
+              <img src="img/work-2.svg" alt="Интерфейс менеджера задач со списком дел" width="800" height="520" loading="lazy">
+            </figure>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-num">02</span>
+                <ul class="tags" aria-label="Технологии">
+                  <li>JavaScript</li><li>DOM</li><li>localStorage</li>
+                </ul>
+              </div>
+              <h3 class="work-title">Менеджер задач</h3>
+              <p class="work-desc">Учебное веб-приложение: добавление и фильтрация задач, отметка выполнения и сохранение списка в localStorage браузера, чтобы дела не пропадали после перезагрузки.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" role="listitem">
+            <figure class="work-thumb">
+              <img src="img/work-3.svg" alt="Схема бизнес-процесса в нотации BPMN 2.0 с дорожками и шлюзами" width="800" height="520" loading="lazy">
+            </figure>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-num">03</span>
+                <ul class="tags" aria-label="Технологии">
+                  <li>BPMN 2.0</li><li>Python</li><li>XML</li>
+                </ul>
+              </div>
+              <h3 class="work-title">BPMN-модель подбора персонала</h3>
+              <p class="work-desc">Схема бизнес-процесса в нотации BPMN 2.0: два пула, три дорожки, шлюзы и потоки сообщений. Отрисована скриптом на Python и сохранена в редактируемом формате .bpmn.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" role="listitem">
+            <figure class="work-thumb">
+              <img src="img/work-4.svg" alt="Таблица заказов в Excel и сформированная карточка заказа в Word" width="800" height="520" loading="lazy">
+            </figure>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-num">04</span>
+                <ul class="tags" aria-label="Технологии">
+                  <li>VBA</li><li>Excel</li><li>Word</li>
+                </ul>
+              </div>
+              <h3 class="work-title">Карточка заказа мастера</h3>
+              <p class="work-desc">Автоматизация учебной мастерской: форма заказа в Excel, расчёт трудоёмкости по норме времени и формирование документа Word макросом VBA в один клик.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== КОНТАКТЫ И ФОРМА ===================== -->
+    <section class="section" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-tag">03 · Контакты</p>
+          <h2 class="section-title" id="contacts-title">Давайте знакомиться</h2>
+          <p class="section-lead">Хотите обсудить проект, стажировку или просто задать вопрос? Напишите в форме ниже или свяжитесь удобным способом — отвечу в течение пары дней.</p>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contact-info reveal">
+            <ul class="contact-list">
+              <li class="contact-item">
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
+                <span class="contact-text">
+                  <span class="contact-label">Телефон</span>
+                  <a href="tel:+79252832333">+7 (925) 283-23-33</a>
+                </span>
+              </li>
+              <li class="contact-item">
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+                <span class="contact-text">
+                  <span class="contact-label">E-mail</span>
+                  <a href="mailto:arturiusrx@gmail.com">arturiusrx@gmail.com</a>
+                </span>
+              </li>
+              <li class="contact-item">
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+                <span class="contact-text">
+                  <span class="contact-label">Город</span>
+                  <span>Санкт-Петербург, Россия</span>
+                </span>
+              </li>
+            </ul>
+
+            <ul class="social-list" aria-label="Социальные сети">
+              <!-- ЗАМЕНИТЬ: ссылки на профили -->
+              <li><a class="social-link" href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+              <li><a class="social-link" href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg></a></li>
+              <li><a class="social-link" href="https://vk.com/" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте"><svg class="icon" aria-hidden="true"><use href="#i-vk"/></svg></a></li>
+              <li><a class="social-link" href="mailto:arturiusrx@gmail.com" aria-label="Написать на e-mail"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+            </ul>
+
+            <div class="qr-card">
+              <img class="qr-img" src="img/qr.svg" alt="QR-код со ссылкой на сайт-портфолио" width="132" height="132" loading="lazy">
+              <div class="qr-text">
+                <span class="qr-title"><svg class="icon" aria-hidden="true"><use href="#i-qr"/></svg>Открыть сайт на телефоне</span>
+                <p>Наведите камеру смартфона на QR-код — страница откроется в мобильном браузере.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card reveal">
+            <h3 class="form-title">Форма обратной связи</h3>
+            <p class="form-note">Поля, отмеченные <span class="req">*</span>, обязательны для заполнения.</p>
+
+            <!-- Атрибут novalidate включается скриптом: без JS работают встроенные проверки браузера -->
+            <form class="contact-form" id="contact-form" action="#contacts" method="get">
+              <div class="field">
+                <label for="name">Ваше имя <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name" placeholder="Например, Анна" autocomplete="name"
+                       required minlength="2" aria-describedby="name-error">
+                <p class="field-error" id="name-error" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="email">E-mail <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" placeholder="name@mail.ru" autocomplete="email"
+                       inputmode="email" required aria-describedby="email-error">
+                <p class="field-error" id="email-error" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="message">Сообщение <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" rows="5" placeholder="Расскажите о задаче или вопросе…"
+                          required minlength="10" aria-describedby="message-error"></textarea>
+                <p class="field-error" id="message-error" aria-live="polite"></p>
+              </div>
+
+              <button class="btn btn-primary btn-block" type="submit">
+                Отправить сообщение
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+              </button>
+
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== ПОДВАЛ ===================== -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo logo-light" href="#home" aria-label="Артур — наверх страницы">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="40" height="40">
+              <rect width="40" height="40" rx="12" fill="url(#logo-grad)"/>
+              <path d="M15.5 13.5 9.5 20l6 6.5M24.5 13.5 30.5 20l-6 6.5M21.8 11.5l-3.6 17" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="logo-text">Артур<span class="logo-dot">.dev</span></span>
+        </a>
+        <p class="footer-about">Сайт-портфолио студента ГУАП. Свёрстан вручную на HTML, CSS и JavaScript — без конструкторов и шаблонов.</p>
+        <ul class="social-list social-list-light" aria-label="Социальные сети в подвале">
+          <!-- ЗАМЕНИТЬ: ссылки на профили -->
+          <li><a class="social-link" href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+          <li><a class="social-link" href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg></a></li>
+          <li><a class="social-link" href="https://vk.com/" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте"><svg class="icon" aria-hidden="true"><use href="#i-vk"/></svg></a></li>
+          <li><a class="social-link" href="mailto:arturiusrx@gmail.com" aria-label="Написать на e-mail"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Навигация в подвале">
+        <h4 class="footer-heading">Разделы</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Главная</a></li>
+          <li><a href="#about">Обо мне</a></li>
+          <li><a href="#portfolio">Портфолио</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Связаться</h4>
+        <ul class="footer-links footer-contacts">
+          <li><a href="tel:+79252832333"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>+7 (925) 283-23-33</a></li>
+          <li><a href="mailto:arturiusrx@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>arturiusrx@gmail.com</a></li>
+          <li><span class="footer-static"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Санкт-Петербург</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="copyright">© <span id="year">2026</span> Артур. Все права защищены.</p>
+      <p class="footer-made">Сделано вручную · HTML · CSS · JavaScript</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#home" id="to-top" aria-label="Вернуться наверх">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+  </a>
+
+  <noscript>
+    <p class="noscript-note">Для работы интерактивных элементов (меню на смартфоне, проверка формы) включите JavaScript. Содержимое страницы доступно и без него.</p>
+  </noscript>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

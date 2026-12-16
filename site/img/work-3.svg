@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Обложка проекта «BPMN-модель подбора персонала»</title>
+  <desc id="d3">Мини-схема бизнес-процесса в нотации BPMN 2.0: пул кандидата и пул организации с дорожками, задачами, шлюзом и потоками сообщений.</desc>
+  <defs>
+    <linearGradient id="w3-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0891b2"/>
+      <stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+    <filter id="w3-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.26"/>
+    </filter>
+    <pattern id="w3-dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#ffffff" opacity="0.16"/>
+    </pattern>
+    <marker id="w3-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10 1.8 5Z" fill="#0f172a"/>
+    </marker>
+    <marker id="w3-arrow-a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10 1.8 5Z" fill="#4f46e5"/>
+    </marker>
+    <marker id="w3-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M1 1 9 5 1 9" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="520" fill="url(#w3-bg)"/>
+  <rect width="800" height="520" fill="url(#w3-dots)"/>
+  <circle cx="730" cy="460" r="170" fill="#ffffff" opacity="0.07"/>
+  <circle cx="60" cy="70" r="140" fill="#ffffff" opacity="0.08"/>
+
+  <!-- белый холст -->
+  <g filter="url(#w3-shadow)">
+    <rect x="58" y="52" width="684" height="416" rx="22" fill="#ffffff"/>
+  </g>
+
+  <!-- ===== Пул 1: Кандидат (чёрный ящик) ===== -->
+  <rect x="88" y="82" width="624" height="86" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M98 83h18v84H98a9 9 0 0 1-9-9V92a9 9 0 0 1 9-9Z" fill="#e2e8f0"/>
+  <line x1="116" y1="83" x2="116" y2="167" stroke="#94a3b8" stroke-width="2"/>
+  <text x="106" y="125" transform="rotate(-90 106 125)" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#475569">Кандидат</text>
+
+  <!-- стартовое событие-сообщение -->
+  <circle cx="168" cy="125" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="2.4"/>
+  <rect x="158" y="118" width="20" height="14" rx="2.5" fill="none" stroke="#0f172a" stroke-width="1.7"/>
+  <path d="m159 120 9 6 9-6" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- задача «Отправить резюме» -->
+  <rect x="228" y="101" width="176" height="48" rx="12" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <text x="316" y="130" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Отправить резюме</text>
+
+  <!-- конечное событие кандидата -->
+  <circle cx="478" cy="125" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+
+  <line x1="186" y1="125" x2="224" y2="125" stroke="#0f172a" stroke-width="2" marker-end="url(#w3-arrow)"/>
+  <line x1="404" y1="125" x2="457" y2="125" stroke="#0f172a" stroke-width="2" marker-end="url(#w3-arrow)"/>
+
+  <!-- ===== Пул 2: Организация с двумя дорожками ===== -->
+  <rect x="88" y="188" width="624" height="252" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M98 189h18v250H98a9 9 0 0 1-9-9V198a9 9 0 0 1 9-9Z" fill="#e2e8f0"/>
+  <line x1="116" y1="189" x2="116" y2="439" stroke="#94a3b8" stroke-width="2"/>
+  <text x="106" y="314" transform="rotate(-90 106 314)" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#475569">Организация</text>
+  <line x1="116" y1="322" x2="711" y2="322" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="128" y="205" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#64748b">HR-служба</text>
+  <text x="128" y="346" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#64748b">Руководитель</text>
+
+  <!-- старт организации -->
+  <circle cx="164" cy="262" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2.4"/>
+
+  <!-- задача «Проверить резюме» -->
+  <rect x="200" y="236" width="152" height="52" rx="12" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="276" y="266" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#312e81">Проверить резюме</text>
+
+  <!-- исключающий шлюз -->
+  <path d="M420 236 446 262 420 288 394 262Z" fill="#ffffff" stroke="#4f46e5" stroke-width="2.4"/>
+  <text x="420" y="270" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#4f46e5">×</text>
+
+  <!-- задача «Оформить оффер» -->
+  <rect x="484" y="236" width="156" height="52" rx="12" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="562" y="266" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#312e81">Оформить оффер</text>
+
+  <!-- конечное событие организации -->
+  <circle cx="678" cy="262" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+
+  <line x1="180" y1="262" x2="197" y2="262" stroke="#4f46e5" stroke-width="2" marker-end="url(#w3-arrow-a)"/>
+  <line x1="353" y1="262" x2="391" y2="262" stroke="#4f46e5" stroke-width="2" marker-end="url(#w3-arrow-a)"/>
+  <line x1="448" y1="262" x2="481" y2="262" stroke="#4f46e5" stroke-width="2" marker-end="url(#w3-arrow-a)"/>
+  <line x1="641" y1="262" x2="660" y2="262" stroke="#4f46e5" stroke-width="2" marker-end="url(#w3-arrow-a)"/>
+
+  <!-- дорожка руководителя -->
+  <rect x="344" y="356" width="184" height="52" rx="12" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="436" y="386" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#312e81">Провести интервью</text>
+
+  <line x1="420" y1="289" x2="420" y2="352" stroke="#4f46e5" stroke-width="2" marker-end="url(#w3-arrow-a)"/>
+  <path d="M529 382h76V291" fill="none" stroke="#4f46e5" stroke-width="2" marker-end="url(#w3-arrow-a)"/>
+
+  <!-- потоки сообщений (штриховые) -->
+  <path d="M316 150v14c0 14-10 20-24 24l-112 36" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#w3-open)"/>
+  <circle cx="316" cy="152" r="4.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+
+  <path d="M562 235v-38c0-22-22-30-40-34l-30-10" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#w3-open)"/>
+  <circle cx="562" cy="233" r="4.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+
+  <!-- плашки -->
+  <rect x="586" y="30" width="156" height="38" rx="19" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.42"/>
+  <text x="664" y="55" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#ffffff">BPMN 2.0</text>
+  <rect x="36" y="452" width="164" height="38" rx="19" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.42"/>
+  <text x="118" y="477" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#ffffff">Python · Pillow</text>
+</svg>

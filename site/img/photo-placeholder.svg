@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720" width="640" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Авторская иллюстрация «Разработчик за работой»</title>
+  <desc id="d">Векторный портрет разработчика в наушниках и худи за ноутбуком. Используется как заставка, пока не добавлено личное фото.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="0.55" stop-color="#4338ca"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="hoodie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0e7ff"/>
+      <stop offset="1" stop-color="#a5b4fc"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#164e63"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f0abfc" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#f0abfc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#ffffff" opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="640" height="720" fill="url(#bg)"/>
+  <rect width="640" height="720" fill="url(#dots)"/>
+  <circle cx="120" cy="130" r="210" fill="url(#glow1)"/>
+  <circle cx="540" cy="560" r="230" fill="url(#glow2)"/>
+
+  <!-- декоративные кольца -->
+  <circle cx="560" cy="118" r="64" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+  <circle cx="560" cy="118" r="44" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+  <circle cx="76" cy="590" r="86" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2"/>
+
+  <!-- плавающие «чипы» кода -->
+  <g font-family="Consolas, 'Cascadia Code', monospace" font-weight="700">
+    <g>
+      <rect x="44" y="94" width="132" height="50" rx="16" fill="#ffffff" fill-opacity="0.13" stroke="#ffffff" stroke-opacity="0.28"/>
+      <text x="110" y="127" text-anchor="middle" font-size="24" fill="#e0f2fe">&lt;/&gt;</text>
+    </g>
+    <g>
+      <rect x="478" y="160" width="112" height="50" rx="16" fill="#ffffff" fill-opacity="0.13" stroke="#ffffff" stroke-opacity="0.28"/>
+      <text x="534" y="193" text-anchor="middle" font-size="24" fill="#fde68a">{ }</text>
+    </g>
+    <g>
+      <rect x="52" y="316" width="98" height="44" rx="14" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.24"/>
+      <text x="101" y="345" text-anchor="middle" font-size="20" fill="#a5f3fc">=&gt;</text>
+    </g>
+    <g>
+      <rect x="500" y="420" width="100" height="44" rx="14" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.24"/>
+      <text x="550" y="449" text-anchor="middle" font-size="19" fill="#fbcfe8">npm</text>
+    </g>
+  </g>
+
+  <!-- фигура разработчика -->
+  <g>
+    <!-- корпус в худи -->
+    <path d="M150 720c6-108 66-160 170-160s164 52 170 160Z" fill="url(#hoodie)"/>
+    <path d="M258 578c14 26 38 40 62 40s48-14 62-40l-24-16c-10 15-24 23-38 23s-28-8-38-23Z" fill="#818cf8"/>
+    <!-- шея -->
+    <rect x="288" y="506" width="64" height="82" rx="26" fill="#e8b48e"/>
+    <path d="M288 548c18 12 46 12 64 0v20c-18 12-46 12-64 0Z" fill="#d99a72"/>
+
+    <!-- голова -->
+    <circle cx="234" cy="446" r="17" fill="#e8b48e"/>
+    <circle cx="406" cy="446" r="17" fill="#e8b48e"/>
+    <ellipse cx="320" cy="438" rx="92" ry="104" fill="#f6cba6"/>
+    <path d="M228 430c-8-94 42-128 96-128 62 0 108 36 98 132-10-44-36-60-74-64-48-6-88 12-100 60-6-1-14-1-20 0Z" fill="#1e1b4b"/>
+    <path d="M238 356c26-28 96-36 148-6-14-30-52-48-92-46-34 2-52 20-56 52Z" fill="#312e81"/>
+
+    <!-- очки и глаза -->
+    <g fill="none" stroke="#1e1b4b" stroke-width="7">
+      <circle cx="282" cy="450" r="27" fill="#ffffff" fill-opacity="0.18"/>
+      <circle cx="360" cy="450" r="27" fill="#ffffff" fill-opacity="0.18"/>
+      <path d="M309 448h24M255 444l-22-4M387 444l22-4" stroke-linecap="round"/>
+    </g>
+    <ellipse cx="284" cy="452" rx="8" ry="10" fill="#1e1b4b"/>
+    <ellipse cx="358" cy="452" rx="8" ry="10" fill="#1e1b4b"/>
+    <circle cx="287" cy="449" r="2.6" fill="#ffffff"/>
+    <circle cx="361" cy="449" r="2.6" fill="#ffffff"/>
+
+    <!-- брови и улыбка -->
+    <path d="M262 414c12-8 28-9 40-4M338 410c12-5 28-4 40 4" fill="none" stroke="#1e1b4b" stroke-width="6" stroke-linecap="round"/>
+    <path d="M298 494c14 16 34 16 46 0" fill="none" stroke="#a8552f" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- наушники -->
+    <path d="M214 404c0-70 44-112 106-112s106 42 106 112" fill="none" stroke="#0f172a" stroke-width="18" stroke-linecap="round"/>
+    <rect x="196" y="392" width="38" height="82" rx="19" fill="#0f172a"/>
+    <rect x="406" y="392" width="38" height="82" rx="19" fill="#0f172a"/>
+    <rect x="204" y="404" width="22" height="58" rx="11" fill="#22d3ee"/>
+    <rect x="414" y="404" width="22" height="58" rx="11" fill="#22d3ee"/>
+
+    <!-- ноутбук -->
+    <g>
+      <rect x="192" y="602" width="256" height="106" rx="14" fill="url(#screen)" stroke="#67e8f9" stroke-width="4"/>
+      <rect x="214" y="624" width="96" height="12" rx="6" fill="#67e8f9"/>
+      <rect x="214" y="648" width="150" height="10" rx="5" fill="#ffffff" fill-opacity="0.45"/>
+      <rect x="214" y="668" width="120" height="10" rx="5" fill="#ffffff" fill-opacity="0.28"/>
+      <rect x="214" y="688" width="64" height="10" rx="5" fill="#a5b4fc"/>
+      <circle cx="408" cy="654" r="18" fill="none" stroke="#a5f3fc" stroke-width="4" stroke-dasharray="6 6"/>
+      <rect x="152" y="704" width="336" height="20" rx="10" fill="#cbd5e1"/>
+      <rect x="152" y="704" width="336" height="9" rx="4.5" fill="#e2e8f0"/>
+    </g>
+  </g>
+</svg>
